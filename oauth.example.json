@@ -1,0 +1,11 @@
+{
+  "key": "OPTIONAL_BASE64_PUBLIC_KEY_TO_PIN_EXTENSION_ID",
+  "oauth2": {
+    "client_id": "YOUR_CHROME_EXTENSION_OAUTH_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/gmail.send",
+      "https://www.googleapis.com/auth/gmail.settings.basic",
+      "https://www.googleapis.com/auth/calendar.events"
+    ]
+  }
+}

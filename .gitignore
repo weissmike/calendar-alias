@@ -1,0 +1,9 @@
+node_modules/
+dist/
+playwright-report/
+test-results/
+.playwright-mcp/
+oauth.local.json
+.env
+.env.local
+*.log

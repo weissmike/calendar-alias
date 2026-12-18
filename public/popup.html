@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Google Calendar Alias</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Calendar Alias</h1>
+        <p class="subtitle">Send invites &amp; RSVPs from a Workspace alias</p>
+      </header>
+
+      <section class="section">
+        <label class="field-label" for="sender-name">Your name (used in From header)</label>
+        <input
+          id="sender-name"
+          data-testid="sender-name"
+          type="text"
+          placeholder="e.g. Alex Rivera"
+        />
+      </section>
+
+      <section class="section">
+        <label class="field-label" for="mode-select">Delivery mode</label>
+        <select id="mode-select" data-testid="mode-select">
+          <option value="dry-run">Dry-run (build &amp; preview iMIP)</option>
+          <option value="gmail-api">Gmail API (send via Workspace alias)</option>
+        </select>
+        <button type="button" id="sync-gmail-btn" data-testid="sync-gmail-btn" style="margin-top:8px;width:100%;padding:7px 10px;border:1px solid #d1d5db;border-radius:6px;background:#f9fafb;cursor:pointer;font-weight:600;">
+          Connect &amp; sync aliases from Gmail
+        </button>
+        <p id="sync-status" class="subtitle" style="margin:6px 0 0;" hidden></p>
+      </section>
+
+      <section class="section">
+        <h2>Workspace aliases</h2>
+        <form id="alias-form" class="alias-form">
+          <input
+            id="alias-email"
+            data-testid="alias-email"
+            type="email"
+            placeholder="alias@yourdomain.com"
+            required
+          />
+          <input
+            id="alias-name"
+            data-testid="alias-name"
+            type="text"
+            placeholder="Label (optional, menu only)"
+          />
+          <button type="submit" data-testid="add-alias-btn">Add alias</button>
+        </form>
+        <p id="form-error" class="error" role="alert" hidden></p>
+        <ul id="alias-list" data-testid="alias-list" class="alias-list"></ul>
+      </section>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>

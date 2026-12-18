@@ -1,0 +1,123 @@
+.gca-alias-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+  padding: 8px 10px;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  background: #f8f9fa;
+  font-family: "Google Sans", Roboto, Arial, sans-serif;
+  font-size: 12px;
+  color: #3c4043;
+}
+
+.gca-alias-label {
+  font-weight: 600;
+}
+
+.gca-alias-select {
+  padding: 4px 8px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  background: #ffffff;
+  font-size: 12px;
+}
+
+.gca-btn {
+  padding: 5px 10px;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  background: #ffffff;
+  color: #1a73e8;
+  font-weight: 600;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.gca-btn-primary {
+  border-color: #1a73e8;
+  background: #1a73e8;
+  color: #ffffff;
+}
+
+.gca-status {
+  width: 100%;
+  font-size: 12px;
+  font-weight: 500;
+  color: #137333;
+}
+
+.gca-status.gca-error {
+  color: #c5221f;
+}
+
+.gca-preview-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483647;
+  background: rgba(32, 33, 36, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.gca-preview-modal {
+  width: min(680px, 100%);
+  max-height: 85vh;
+  overflow: auto;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 12px 36px rgba(0, 0, 0, 0.28);
+  padding: 18px 20px;
+  font-family: "Google Sans", Roboto, Arial, sans-serif;
+  color: #202124;
+}
+
+.gca-preview-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.gca-preview-header h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.gca-preview-meta {
+  display: grid;
+  gap: 4px;
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  background: #f8f9fa;
+  border: 1px solid #dadce0;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+.gca-preview-code {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  background: #1f2937;
+  color: #f9fafb;
+  border-radius: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+  line-height: 1.45;
+  white-space: pre-wrap;
+  word-break: break-word;
+  max-height: 320px;
+  overflow: auto;
+}
+
+.gca-preview-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: flex-end;
+}

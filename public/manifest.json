@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Google Calendar Alias",
+  "version": "0.1.0",
+  "description": "Send Google Calendar invitations and RSVP responses from a Google Workspace alias via iMIP/Gmail.",
+  "permissions": ["storage", "identity"],
+  "host_permissions": [
+    "https://calendar.google.com/*",
+    "https://gmail.googleapis.com/*",
+    "https://www.googleapis.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Google Calendar Alias",
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://calendar.google.com/*"],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
