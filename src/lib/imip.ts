@@ -166,7 +166,7 @@ export function buildInviteIcs(payload: InvitePayload): string {
 
   const lines: string[] = [
     'BEGIN:VCALENDAR',
-    'PRODID:-//Google Calendar Alias Extension//EN',
+    'PRODID:-//Calendar Alias Extension//EN',
     'VERSION:2.0',
     'CALSCALE:GREGORIAN',
     `METHOD:${method}`,
@@ -229,7 +229,7 @@ export function buildRsvpIcs(payload: RsvpPayload): string {
 
   const lines: string[] = [
     'BEGIN:VCALENDAR',
-    'PRODID:-//Google Calendar Alias Extension//EN',
+    'PRODID:-//Calendar Alias Extension//EN',
     'VERSION:2.0',
     'CALSCALE:GREGORIAN',
     'METHOD:REPLY',

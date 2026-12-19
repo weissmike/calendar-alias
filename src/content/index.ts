@@ -453,7 +453,7 @@ async function injectInviteBar(
           uid:
             existingMeta?.iCalUID ??
             container.getAttribute('data-gca-uid') ??
-            `${crypto.randomUUID()}@google-calendar-alias`,
+            `${crypto.randomUUID()}@calendar-alias.local`,
           summary,
           description,
           location: locationText,
@@ -542,7 +542,7 @@ function injectRsvpBar(container: Element, settings: AliasSettings): void {
         container.querySelector('#rAECCd, [role="heading"]')?.textContent?.trim() ??
         'Calendar Event';
       const uid =
-        container.getAttribute('data-gca-uid') ?? `${crypto.randomUUID()}@google-calendar-alias`;
+        container.getAttribute('data-gca-uid') ?? `${crypto.randomUUID()}@calendar-alias.local`;
       const startIso = container.getAttribute('data-gca-start') ?? new Date().toISOString();
       const endIso =
         container.getAttribute('data-gca-end') ?? new Date(Date.now() + 3600_000).toISOString();

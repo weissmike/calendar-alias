@@ -1,8 +1,8 @@
 {
-  "name": "google-calendar-alias",
+  "name": "calendar-alias",
   "version": "0.1.0",
   "private": true,
-  "description": "Browser extension to send Google Calendar invites and RSVP responses from a Google Workspace alias via iMIP/Gmail.",
+  "description": "Unofficial Chrome MV3 extension to send calendar invites and RSVP responses from a Workspace email alias via iMIP/Gmail.",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
